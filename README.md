@@ -30,5 +30,5 @@ A growing collection of end-to-end ML projects built in Python.
 ## Repository Structure
 ```text
 ├── ML Project 1 - Titanic.ipynb/    # End-to-end binary classification with leak-free Scikit-Learn pipelines
-└── ML Project 2 - Bank-Marketing.ipynb
+├── ML Project 2 - Bank-Marketing.ipynb
 └── README.md
